@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/SwiftUI-orange?logo=swift&logoColor=white" alt="SwiftUI">
   <img src="https://img.shields.io/badge/成本-约%20¥3–5%20%2F%20部电影-d9a05b" alt="每部电影约 3–5 元">
   <img src="https://img.shields.io/badge/API%20Key-只存钥匙串-2f6f4f" alt="Key 只存钥匙串">
+  <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License">
 </p>
 
 <p align="center">
@@ -203,6 +204,10 @@ open CineSub.xcodeproj
 - [OpenRouter](https://openrouter.ai) 与 [DeepSeek](https://www.deepseek.com)：翻译模型
 - [TMDB](https://www.themoviedb.org)：电影资料。*This product uses the TMDB API but is not endorsed or certified by TMDB.*
 - Apple Translation：本机翻译
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Garrick Zhang
 
 ---
 
