@@ -1,0 +1,4 @@
+// 公共构建设置。个人签名信息放在同目录的 Signing.xcconfig（不提交到 git）。
+// 第一次构建：cp Config/Signing.example.xcconfig Config/Signing.xcconfig，填上你自己的 Team ID。
+BUNDLE_ID_PREFIX = com.garrickz2
+#include? "Signing.xcconfig"

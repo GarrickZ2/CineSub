@@ -1,0 +1,11 @@
+.DS_Store
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# 个人签名信息（Team ID）
+Config/Signing.xcconfig
+# Xcode 个人状态
+*.xcuserstate
+xcuserdata/

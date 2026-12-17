@@ -1,0 +1,6 @@
+// 复制成 Signing.xcconfig 并填上你的 Apple 开发者 Team ID
+// （Xcode → Settings → Accounts 里能看到；免费的 Personal Team 也可以）
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+
+// Bundle ID 前缀：com.garrickz2 已被注册，你需要换成自己的
+BUNDLE_ID_PREFIX = com.yourname
